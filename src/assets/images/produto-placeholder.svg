@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title description">
+  <title id="title">Produto sem imagem</title>
+  <desc id="description">Ilustracao de uma caixa representando um produto sem fotografia</desc>
+  <rect width="800" height="600" fill="#f1f3f2"/>
+  <path d="M400 154 572 246v180L400 518 228 426V246l172-92Z" fill="#d9dedb"/>
+  <path d="m228 246 172 92 172-92M400 338v180" fill="none" stroke="#79847e" stroke-width="18" stroke-linejoin="round"/>
+  <path d="m316 199 172 92" fill="none" stroke="#79847e" stroke-width="18" stroke-linecap="round"/>
+</svg>
